@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "MasterHttpRelayVPN",
+  "outputfilename": "mhrvpn",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "MasterHttpRelayVPN Project",
+    "email": "support@masterdnsvpn.com"
+  },
+  "info": {
+    "companyName": "MasterHttpRelayVPN",
+    "productName": "MasterHttpRelayVPN",
+    "productVersion": "1.0.0",
+    "copyright": "MIT License",
+    "comments": "Domain-fronted proxy for bypassing filtering"
+  }
+}

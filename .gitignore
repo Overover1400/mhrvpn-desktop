@@ -1,0 +1,27 @@
+# Build artifacts
+build/bin/
+frontend/dist/
+*.exe
+*.app
+*.dmg
+*.zip
+
+# Dev artifacts
+frontend/node_modules/
+frontend/.svelte-kit/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User config (never commit)
+config.json
+ca/
+ca.crt
+ca.key
